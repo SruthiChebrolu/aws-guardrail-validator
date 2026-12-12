@@ -85,3 +85,7 @@ pytest -v
 ## License
 
 MIT
+
+## Author
+
+Venkata Sai Sruthi Chebrolu · [Portfolio](https://sruthichebrolu.github.io) · [LinkedIn](https://www.linkedin.com/in/venkata10)
